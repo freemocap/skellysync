@@ -25,6 +25,7 @@ keywords = ["video",
 dependencies = [
 "pydantic>=2.0",
 "librosa==0.10.1",
+"audioread>=3.1.0",  # librosa loads audio through it; older releases import the aifc module that Python 3.13 removed
 "numpy>=1.26.2,<3",
 "scipy>=1.11.4,<2",
 "opencv-contrib-python>=4.8",
@@ -34,7 +35,7 @@ dependencies = [
 "setuptools==75.8.0"
 ]
 
-requires-python = ">=3.10,<3.13"
+requires-python = ">=3.10,<3.14"
 
 dynamic = ["version"]
 
